@@ -65,6 +65,10 @@ section:not(.hero, footer section) {
   font-size: var(--font-size-l);
 }
 
+.time::before {
+  display: none;
+}
+
 .condition {
   text-align: center;
   white-space: pre-line;
