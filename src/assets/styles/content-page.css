@@ -207,11 +207,6 @@ button.print {
   align-items: center;
 }
 
-.download:hover {
-  box-shadow: inset 0 0 0 400px var(--central-ministry-colour);
-  color: white;
-}
-
 .error-title {
   font-size: var(--font-size-xxl);
   margin-bottom: var(--spacing-s);
