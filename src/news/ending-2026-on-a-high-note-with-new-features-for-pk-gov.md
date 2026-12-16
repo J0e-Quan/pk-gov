@@ -8,6 +8,8 @@ excerpt: The final update of the year opens up more information for developers, 
 thumbnail: /assets/news-media/ending-2026-on-a-high-note-with-new-features-for-pk-gov/thumbnail.webp
 ---
 
+(NOTE: The video event for this set of updates is available on <a class='link' href='https://www.youtube.com/watch?v=3LYUPtEZLlE' target='_blank' rel='noreferrer'>our YouTube channel</a>)
+
 Over the past few months, the Ministry of Technology has been tirelessly working to add several new features to pk-gov and improve the website's design and architecture for easier development in the future. As many of these changes were targeted towards the website's core functionality and internal files, we decided to release the new features all at once as a "big year-end update", which is coming to pk-gov today!
 
 ## Preparing pk-gov for the future
