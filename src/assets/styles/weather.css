@@ -1,10 +1,11 @@
 section:not(.hero, footer section) {
-  padding: 2rem 5rem;
+  padding: var(--spacing-section-normal);
 }
 
 .text {
-  font-size: 1.5rem;
-  margin-bottom: 2rem;
+  font-size: var(--font-size-s);
+  margin-bottom: var(--spacing-m);
+  line-height: var(--line-height-relaxed);
 }
 
 .loader {
@@ -31,14 +32,14 @@ section:not(.hero, footer section) {
 }
 
 .current-weather.temp {
-  font-size: 5rem;
+  font-size: var(--font-size-xxxl);
   grid-column: 2;
   grid-row: 1;
 }
 
 .current-weather.condition {
   text-align: left;
-  font-size: 2.5rem;
+  font-size: var(--font-size-l);
   grid-column: 2;
   grid-row: 2;
 }
@@ -61,7 +62,11 @@ section:not(.hero, footer section) {
 
 .time,
 .day {
-  font-size: 2.5rem;
+  font-size: var(--font-size-l);
+}
+
+.time::before {
+  display: none;
 }
 
 .condition {
@@ -71,19 +76,18 @@ section:not(.hero, footer section) {
 
 .icon {
   height: 10rem;
-  margin: -1rem 0;
+  margin: var(--spacing-negative-xs) 0;
 }
 
 .temp {
-  font-size: 1rem;
-  font-size: 2.5rem;
+  font-size: var(--font-size-l);
 }
 
 /* MEDIA QUERIES BELOW */
 @media (max-width: 600px) {
   .header,
   section:not(footer section) {
-    padding: 1rem 2rem;
+    padding: var(--spacing-section-compact);
   }
   .forecast-today hr,
   .forecast-today .heading::before {
@@ -96,8 +100,7 @@ section:not(.hero, footer section) {
     transform: scaleX(1);
   }
   .text {
-    font-size: 1rem;
-    line-height: 1.5;
+    font-size: var(--font-size-xs);
   }
   .current-weather.content {
     grid-template-columns: fit-content 1fr;
@@ -109,11 +112,11 @@ section:not(.hero, footer section) {
     grid-row: 1;
   }
   .current-weather.temp {
-    font-size: 3.5rem;
+    font-size: var(--font-size-xl);
     align-self: center;
   }
   .current-weather.condition {
-    font-size: 1.5rem;
+    font-size: var(--font-size-s);
     grid-column: 1 / -1;
   }
 }

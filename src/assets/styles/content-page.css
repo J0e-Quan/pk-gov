@@ -1,23 +1,20 @@
-section:not(.hero, footer section) {
-  padding: 2rem 5rem;
+section:not(.hero, footer section, .report-feedback) {
+  padding: var(--spacing-section-normal);
 }
 
-.page section {
-  padding: 2rem 0;
-}
-
-.page p {
-  font-size: 1.5rem;
-  margin-bottom: 2rem;
-  line-height: 1.5;
+.page p,
+.page pre {
+  font-size: var(--font-size-s);
+  margin-bottom: var(--spacing-m);
+  line-height: var(--line-height-relaxed);
 }
 
 .page ul,
 .page ol {
-  font-size: 1.5rem;
-  margin: -1rem 0 2rem 0;
-  line-height: 1.5;
-  padding: 0 2rem;
+  font-size: var(--font-size-s);
+  margin: var(--spacing-negative-xs) 0 var(--spacing-m);
+  line-height: var(--line-height-relaxed);
+  padding: 0 var(--spacing-m);
 }
 
 .page ul ul,
@@ -32,7 +29,7 @@ section:not(.hero, footer section) {
 .page img {
   width: 100%;
   height: auto;
-  margin: 0rem 0;
+  margin: 0;
   animation-name: scale-out;
   animation-duration: 0.5s;
   animation-timing-function: ease-out;
@@ -48,7 +45,7 @@ section:not(.hero, footer section) {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-bottom: 2rem;
+  margin-bottom: var(--spacing-m);
 }
 
 .side-by-side p {
@@ -56,31 +53,32 @@ section:not(.hero, footer section) {
   flex-basis: 600px;
 }
 
-.side-by-side img, .side-by-side .bad-guy {
+.side-by-side img,
+.side-by-side .bad-guy {
   flex-grow: 1;
   flex-basis: 300px;
   min-width: 0;
 }
 
 .hero-date {
-  font-size: 2rem;
+  font-size: var(--font-size-m);
 }
 
 .hero-excerpt {
-  font-size: 2rem;
-  font-weight: 400;
+  font-size: var(--font-size-m);
+  font-weight: var(--font-weight-normal);
   font-family: var(--mona-sans);
-  scroll-margin-top: 10rem;
+  scroll-margin-top: var(--header-search-buffer);
 }
 
 .hero-thumbnail {
-  margin-top: 1rem;
+  margin-top: var(--spacing-xs);
   max-width: 100%;
   height: auto;
 }
 
 .start-buttons {
-  margin: -2rem 0 5rem 0;
+  margin: var(--spacing-negative-m) 0 var(--spacing-xxxl) 0;
   display: flex;
   flex-wrap: wrap;
   gap: 2rem;
@@ -93,9 +91,9 @@ section:not(.hero, footer section) {
 
 a.return,
 button.share,
-.button {
-  margin-left: 2rem;
-  margin-right: 2rem;
+.button,
+button.print {
+  margin-inline: var(--spacing-m);
 }
 
 .bad-guy {
@@ -144,7 +142,7 @@ button.share,
   display: flex;
   justify-content: stretch;
   flex-wrap: wrap;
-  margin-bottom: 2rem;
+  margin-bottom: var(--spacing-m);
 }
 
 .colours-list-row {
@@ -157,9 +155,9 @@ button.share,
 .colour {
   flex-grow: 1;
   height: 10rem;
-  font-size: 2rem;
+  font-size: var(--font-size-m);
   color: white;
-  padding: 1rem 1rem;
+  padding: var(--spacing-card-compact);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -201,21 +199,6 @@ button.share,
   color: black;
 }
 
-.download {
-  padding: 1rem 2rem;
-  font-size: 2rem;
-  font-family: var(--mona-sans);
-  color: black;
-  display: flex;
-  max-width: fit-content;
-  box-shadow: inset 0 0 0 0px var(--central-ministry-colour);
-  border: 16px solid var(--central-ministry-colour);
-  transition:
-    box-shadow 0.4s ease-in-out,
-    color 0.4s ease-in-out;
-  will-change: box-shadow, color;
-}
-
 .download-buttons {
   display: flex;
   flex-wrap: wrap;
@@ -224,37 +207,116 @@ button.share,
   align-items: center;
 }
 
-.download:hover {
-  box-shadow: inset 0 0 0 400px var(--central-ministry-colour);
-  color: white;
+.error-title {
+  font-size: var(--font-size-xxl);
+  margin-bottom: var(--spacing-s);
+}
+
+p.error-text,
+.error-text + ul {
+  font-size: var(--font-size-m);
+}
+
+/* STYLES FOR DEMO PIBSS CARD BELOW */
+.pibss-card {
+  flex: 1 1 calc(50% - 0.5rem);
+  display: flex;
+  gap: 1rem;
+  min-width: 540px;
+  max-width: calc(50% - 0.5rem);
+  margin-right: auto;
+}
+
+.pibss-picture {
+  aspect-ratio: 3 / 4;
+  min-width: 0;
+  flex-basis: 180px;
+  flex-shrink: 0;
+  height: auto;
+}
+
+.pibss-picture.show {
+  animation-play-state: running;
+}
+
+.pibss-card-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+}
+
+p.pibss-name {
+  font-family: var(--plex-sans);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-condensed);
+  font-size: var(--font-size-xl);
+  position: relative;
+  overflow: clip;
+  display: inline-block;
+  margin-bottom: 0;
+  line-height: inherit;
+}
+
+p.pibss-type,
+p.pibss-country,
+p.pibss-date,
+p.pibss-location {
+  font-size: var(--font-size-s);
+  position: relative;
+  overflow: clip;
+  display: inline-block;
+  margin-bottom: 0;
+  line-height: inherit;
 }
 
 /* MEDIA QUERIES BELOW */
 @media (max-width: 600px) {
   .header,
   main section:not(footer section) {
-    padding: 1rem 2rem;
+    padding: var(--spacing-section-compact);
   }
   .hero-date {
-    font-size: 1rem;
+    font-size: var(--font-size-xs);
   }
   .hero-excerpt {
-    font-size: 1.5rem;
-    margin-bottom: 2rem;
+    font-size: var(--font-size-s);
+    margin-bottom: var(--spacing-m);
   }
   .page p,
   .page ul,
-  .page ol {
-    font-size: 1rem;
-    line-height: 1.5;
+  .page ol,
+  .page pre {
+    font-size: var(--font-size-xs);
   }
   .colour,
   .download {
-    font-size: 1.5rem;
+    font-size: var(--font-size-s);
   }
   .start-buttons {
     gap: 1rem;
-    margin: 0 0 2rem
+    margin: 0 0 var(--spacing-m);
+  }
+  .error-title {
+    font-size: var(--font-size-l);
+  }
+  .pibss-card,
+  .register-pibss-card {
+    gap: 0.5rem;
+    min-width: 0;
+    max-width: none;
+  }
+  .pibss-picture {
+    flex-shrink: 1;
+  }
+  p.pibss-name {
+    font-size: var(--font-size-s);
+  }
+  p.pibss-type,
+  p.pibss-country,
+  p.pibss-date,
+  p.pibss-location {
+    font-size: var(--font-size-xs);
   }
 }
 /* MEDIA QUERIES ABOVE */

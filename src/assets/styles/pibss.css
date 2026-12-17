@@ -9,7 +9,7 @@ section.filters {
   justify-content: space-between;
   align-items: center;
   gap: 2rem;
-  margin-bottom: 2rem;
+  margin-bottom: var(--spacing-m);
 }
 
 .filters-inputs div {
@@ -19,14 +19,14 @@ section.filters {
 
 label {
   font-family: var(--plex-sans);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
 }
 
 .filters-inputs select,
 .update-location-new-location-select {
   margin: 0;
-  font-size: 1.5rem;
-  padding: 0.5rem 1rem;
+  font-size: var(--font-size-s);
+  padding: var(--spacing-input-compact);
 }
 
 select option {
@@ -75,8 +75,8 @@ select option {
 }
 
 .pibss-name {
-  line-height: 1.2;
-  font-size: 3rem;
+  line-height: var(--line-height-condensed);
+  font-size: var(--font-size-xl);
   position: relative;
   overflow: clip;
   display: inline-block;
@@ -86,7 +86,7 @@ select option {
 .pibss-country,
 .pibss-date,
 .pibss-location {
-  font-size: 1.5rem;
+  font-size: var(--font-size-s);
   position: relative;
   overflow: clip;
   display: inline-block;
@@ -117,9 +117,9 @@ select option {
 }
 
 .search-input {
-  padding: 0.5rem 1rem;
+  padding: var(--spacing-input-compact);
   border: 16px solid var(--central-ministry-colour);
-  font-size: 1.5rem;
+  font-size: var(--font-size-s);
   min-width: 0;
   width: 80%;
   height: 100%;
@@ -127,15 +127,15 @@ select option {
 
 button.filters-submit {
   margin: 0 auto;
-  font-size: 1.5rem;
+  font-size: var(--font-size-s);
 }
 
 /* PIBSS DATABASE STYLES ABOVE */
 /* PIBSS STATISTICS STYLES BELOW */
 .value {
-  font-size: 10rem;
-  margin-bottom: -1rem;
-  line-height: 1.2;
+  font-size: var(--font-size-pibss-value);
+  margin-bottom: var(--spacing-negative-xs);
+  line-height: var(--line-height-condensed);
   display: inline-block;
   overflow: hidden;
   transition: transform 0.3s ease-in-out;
@@ -144,8 +144,8 @@ button.filters-submit {
   animation: shrink 0.3s ease-in-out 2 alternate;
 }
 .statistics .text {
-  font-size: 4rem;
-  margin-bottom: 4rem;
+  font-size: var(--font-size-xxl);
+  margin-bottom: var(--spacing-xxl);
 }
 .charts {
   display: grid;
@@ -167,7 +167,7 @@ button.filters-submit {
 /* PIBSS STATISTICS STYLES ABOVE */
 /* PIBSS LOGIN STYLES BELOW */
 .notice-text {
-  font-size: 2rem;
+  font-size: var(--font-size-m);
 }
 section.login-form {
   display: flex;
@@ -176,22 +176,25 @@ section.login-form {
   justify-content: center;
   padding-top: 0 !important;
 }
+.notice .heading::before {
+  display: none;
+}
 .login-item {
   display: flex;
   flex-direction: column;
 }
 .login-item label {
-  font-size: 3rem;
+  font-size: var(--font-size-xl);
 }
 .login-item input {
-  padding: 0.5rem 1rem;
+  padding: var(--spacing-input-compact);
   border: 16px solid var(--central-ministry-colour);
-  font-size: 2rem;
+  font-size: var(--font-size-m);
   min-width: 0;
 }
 .login-form button {
   margin: 0;
-  padding: 0.5rem 2rem;
+  padding: var(--spacing-input-compact);
   height: fit-content;
   align-self: flex-end;
 }
@@ -207,7 +210,7 @@ section.login-form {
   margin: 0;
 }
 .disclaimer-text {
-  font-size: 2rem;
+  font-size: var(--font-size-m);
 }
 .splash-screen {
   min-height: 70vh;
@@ -216,10 +219,10 @@ main section.form {
   padding-top: 0;
 }
 main:has(.form) + .end-buttons {
-  padding-bottom: 25vh;
+  padding-bottom: var(--form-bottom-buffer);
 }
 .form-step-button-wrapper {
-  margin: -1rem 0 1rem;
+  margin: var(--spacing-negative-xs) 0 var(--spacing-xs);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -231,7 +234,7 @@ main:has(.form) + .end-buttons {
   margin-left: auto;
 }
 .form-step-button {
-  font-size: 2rem;
+  font-size: var(--font-size-m);
   text-decoration: underline;
 }
 .form-step-button:hover {
@@ -241,8 +244,11 @@ main:has(.form) + .end-buttons {
   color: var(--central-ministry-colour);
 }
 .progress-title {
-  line-height: 1.2;
-  margin-bottom: 1rem;
+  line-height: var(--line-height-condensed);
+  margin-bottom: var(--spacing-xs);
+}
+.progress-title::before {
+  display: none;
 }
 .progress-bar-wrapper {
   width: 100%;
@@ -258,25 +264,28 @@ main:has(.form) + .end-buttons {
   transition: width 0.5s ease-in-out;
 }
 .instruction {
-  font-size: 3rem;
-  line-height: 1.2;
-  margin-bottom: 1rem;
+  font-size: var(--font-size-xl);
+  line-height: var(--line-height-condensed);
+  margin-bottom: var(--spacing-xs);
 }
 .note {
-  margin-top: 1rem;
-  font-size: 1.5rem;
+  margin-top: var(--spacing-xs);
+  font-size: var(--font-size-s);
+}
+.splash-screen-title::before {
+  display: none;
 }
 .splash-screen-text {
-  font-size: 2rem;
-  margin-bottom: 2rem;
+  font-size: var(--font-size-m);
+  margin-bottom: var(--spacing-m);
 }
 button.splash-screen-start-button {
   margin: 0 auto;
 }
 button.register-submit-button {
-  font-size: 3rem;
+  font-size: var(--font-size-xl);
   margin: 0;
-  padding: 0rem 1.5rem;
+  /* padding: 0 var(--spacing-input-compact); */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -290,7 +299,7 @@ button.register-submit-button {
   height: 7rem;
 }
 button.register-photo-form-button {
-  font-size: 2rem;
+  font-size: var(--font-size-m);
   margin: 0;
 }
 .register-photo-container {
@@ -322,10 +331,10 @@ button.register-camera-button {
 .register-pibss-card {
   transition: none;
   width: fit-content;
-  margin: 0 auto 1rem;
+  margin: 0 auto var(--spacing-xs);
 }
 .register-confirm-note {
-  margin: -1rem 0 2rem;
+  margin: var(--spacing-negative-xs) 0 var(--spacing-m);
 }
 button.register-confirm-button {
   margin: 0 auto;
@@ -342,12 +351,7 @@ button.register-confirm-button {
 .form-select,
 .register-country-select,
 .register-location-select {
-  padding: 1rem 2rem;
-  border: 16px solid var(--central-ministry-colour);
-  font-size: 2rem;
-  min-width: 0;
-  height: 100%;
-  margin-right: -16px;
+  margin-right: var(--spacing-negative-xs);
   margin-top: 0;
   flex-grow: 1;
 }
@@ -384,24 +388,24 @@ button.update-location-search-button {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-bottom: 1rem;
+  margin-bottom: var(--spacing-xs);
   align-items: center;
 }
 .update-location-label {
-  font-size: 3rem;
+  font-size: var(--font-size-xl);
 }
 .update-location-old-location-text {
-  font-size: 3rem;
+  font-size: var(--font-size-xl);
 }
 button.update-location-submit-button {
   margin: 0;
-  font-size: 1.5rem;
-  padding: 0.5rem 1rem;
+  font-size: var(--font-size-s);
+  padding: var(--spacing-input-compact);
 }
 .loading-circle {
   width: 30vw;
   height: auto;
-  margin: 2rem auto;
+  margin: var(--spacing-m) auto;
   display: block;
 }
 .status-text {
@@ -429,24 +433,24 @@ button.update-location-submit-button {
     flex-shrink: 1;
   }
   .pibss-name {
-    font-size: 1.5rem;
+    font-size: var(--font-size-s);
   }
   .pibss-type,
   .pibss-country,
   .pibss-date,
   .pibss-location {
-    font-size: 1rem;
+    font-size: var(--font-size-xs);
   }
   button.filters-submit {
-    margin: 1rem 0 0 0;
+    margin: var(--spacing-xs) 0 0 0;
   }
   .value {
-    font-size: 4rem;
-    margin-bottom: -0.5rem;
+    font-size: var(--font-size-xxl);
+    margin-bottom: var(--spacing-negative-xxs);
   }
   .statistics .text {
-    font-size: 1.5rem;
-    margin-bottom: 3rem;
+    font-size: var(--font-size-s);
+    margin-bottom: var(--spacing-xl);
   }
   .charts {
     display: flex;
@@ -455,31 +459,32 @@ button.update-location-submit-button {
     justify-content: center;
   }
   .notice .heading {
-    line-height: 1.2;
-    margin-bottom: 0.5rem;
+    line-height: var(--line-height-condensed);
+    margin-bottom: var(--spacing-xxs);
   }
   .notice-text,
   .disclaimer-text {
-    font-size: 1rem;
+    font-size: var(--font-size-xs);
   }
   .login-item label {
-    font-size: 1.5rem;
+    font-size: var(--font-size-s);
   }
   .login-item input {
     width: 100%;
-    font-size: 1.5rem;
+    font-size: var(--font-size-s);
   }
   .splash-screen-title {
-    font-size: 2.5rem;
+    font-size: var(--font-size-l);
   }
   .splash-screen-text {
-    font-size: 1.25rem;
+    font-size: var(--font-size-s);
   }
   .note {
-    font-size: 1rem;
+    font-size: var(--font-size-xs);
   }
   button.register-submit-button {
-    font-size: 1.5rem;
+    font-size: var(--font-size-s);
+    padding: 0 var(--spacing-xxs);
   }
   .form-input-wrapper {
     height: auto;
@@ -493,8 +498,8 @@ button.update-location-submit-button {
   .form-select,
   .register-country-select,
   .register-location-select {
-    font-size: 1rem;
-    padding: 0.5rem 1rem;
+    font-size: var(--font-size-xs);
+    padding: var(--spacing-input-compact);
   }
   .register-photo-wrapper {
     height: auto;
@@ -506,7 +511,7 @@ button.update-location-submit-button {
   .register-photo-form-button {
     width: 100%;
     text-align: center;
-    font-size: 1.5rem;
+    font-size: var(--font-size-s);
   }
   button.register-camera-button {
     display: flex;
@@ -525,28 +530,28 @@ button.update-location-submit-button {
     width: 100%;
     display: flex;
     justify-content: center;
-    padding: 1rem;
+    padding: var(--spacing-m);
   }
   .instruction {
-    font-size: 2rem;
+    font-size: var(--font-size-m);
   }
   .form-step-button-wrapper {
-    margin-bottom: 0.5rem;
+    margin-bottom: var(--spacing-xxs);
   }
   .form-step-button {
-    font-size: 1rem;
+    font-size: var(--font-size-xs);
   }
   .update-location-wrapper {
     gap: 0.5rem;
   }
   .update-location-label {
-    font-size: 1.5rem;
+    font-size: var(--font-size-s);
   }
   .update-location-old-location-text {
-    font-size: 1.5rem;
+    font-size: var(--font-size-s);
   }
   .update-location-wrapper select {
-    margin-bottom: 1rem;
+    margin-bottom: var(--spacing-xs);
   }
   .loading-circle {
     width: 100%;

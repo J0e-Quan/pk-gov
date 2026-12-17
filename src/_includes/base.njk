@@ -1,38 +1,87 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang='en'>
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset='utf-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
     {# Dynamic CSS processing #}
     {% set allStyles = layoutCss | combineAssets(cssPath) %}
     {% for file in allStyles %}
       {% if file and file != "." %}
-        <link rel="stylesheet" href="{{ file | url }}">
+        <link rel='stylesheet' href='{{ file | url }}' />
       {% endif %}
     {% endfor %}
-    <link rel="stylesheet" href="/assets/styles/global.css">
-    <link rel="icon" href="/assets/favicons/generic.svg"/>
-    <link href="/pagefind/pagefind-component-ui.css" rel="stylesheet" vite-ignore>
-    <script src="/pagefind/pagefind-component-ui.js" type="module"></script>
+    <link rel='stylesheet' href='/assets/styles/variables.css' />
+    <link rel='stylesheet' href='/assets/styles/global.css' />
+    {% if favicon and favicon != '' %}
+      <link rel='icon' href='{{ favicon | url }}' />
+    {% else %}
+      <link rel='icon' href='/assets/favicons/generic.svg' />
+    {% endif %}
+    <link href='/pagefind/pagefind-component-ui.css' rel='stylesheet' vite-ignore />
+    <script src='/pagefind/pagefind-component-ui.js' type='module'></script>
     {# Slot for custom page-level head elements #}
-    {% block head %}{% endblock %}
+    {% block head %}
+    {% endblock %}
     <title>{{ title }}</title>
   </head>
   <body>
-   <div class='header-scrollable-area'>
-     <header class="header">
-        <a class="logo-text" href="/">
-          <h3 class="logo-text top">Plushie Kingdom</h3>
-          <h3 class="logo-text bottom">Government</h3>
-        </a>
-        <pagefind-searchbox class="search-desktop" shortcut="none" hide-shortcut placeholder="Search pk-gov..." show-sub-results=true></pagefind-searchbox>
-        <div class="search-mobile">
-          <img class="search-icon" src="/assets/icons/search.svg" alt="search icon">
-          <pagefind-modal class="mobile-modal">
+    <div class='header-scrollable-area'>
+      <header class='header'>
+        {% if isBeta %}
+          <a class='logo-text-beta' href='/'>
+            <h3 class='logo-text-beta left'>
+              pk-gov
+              <span class='logo-text-beta right'>-beta</span>
+            </h3>
+          </a>
+        {% else %}
+          <a class='logo-text' href='/'>
+            <h3 class='logo-text top'>Plushie Kingdom</h3>
+            <h3 class='logo-text bottom'>Government</h3>
+          </a>
+        {% endif %}
+        {% if isBeta %}
+          <pagefind-searchbox
+            class='search-desktop'
+            shortcut='none'
+            hide-shortcut
+            placeholder='Search pk-gov-beta...'
+            show-sub-results='true'
+          ></pagefind-searchbox>
+        {% else %}
+          <pagefind-searchbox
+            class='search-desktop'
+            shortcut='none'
+            hide-shortcut
+            placeholder='Search pk-gov...'
+            show-sub-results='true'
+          ></pagefind-searchbox>
+        {% endif %}
+        <div class='search-mobile'>
+          <svg
+            class='search-icon'
+            width='100%'
+            height='100%'
+            viewBox='0 0 128 128'
+            version='1.1'
+            xmlns='http://www.w3.org/2000/svg'
+            xmlns:xlink='http://www.w3.org/1999/xlink'
+            xml:space='preserve'
+            xmlns:serif='http://www.serif.com/'
+            style='fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;'
+          >
+            <g transform='matrix(1.070959,-0.862364,0.795493,0.987912,-47.055735,63.106654)'>
+              <path d='M64,100L64,64' style='fill:none;stroke-width:4.54px;' />
+            </g>
+            <g transform='matrix(1.070959,-0.862364,0.88335,1.09702,-48.207118,50.714901)'>
+              <circle cx='59' cy='45' r='20' style='fill:none;stroke-width:4.31px;' />
+            </g>
+          </svg>
+          <pagefind-modal class='mobile-modal'>
             <pagefind-modal-header>
-              <pagefind-input placeholder="Search pk-gov..."></pagefind-input>
+              <pagefind-input placeholder='Search pk-gov...'></pagefind-input>
             </pagefind-modal-header>
-     
+
             <pagefind-modal-body>
               <pagefind-summary></pagefind-summary>
               <pagefind-results></pagefind-results>
@@ -41,52 +90,74 @@
         </div>
       </header>
       {{ content | safe }}
-   </div>
-    <footer class="footer">
+    </div>
+    {% if isBeta %}
+    <section class='report-feedback'>
+      <h2 class='report-feedback-title'>Want to help improve this page?</h2>
+      <p>If you have faced a problem with the page which is NOT the page's intended behaviour, please
+        <a
+        class='link'
+        href='https://github.com/J0e-Quan/pk-gov/issues/new?template=bug.yaml'
+        target='_blank'
+        rel='noreferrer'
+        >Report a bug</a>.
+      </p>
+      <p>If you want to suggest changes to a page which is currently behaving as intended, please
+        <a
+        class='link'
+        href='https://github.com/J0e-Quan/pk-gov/issues/new?template=feedback.yaml'
+        target='_blank'
+        rel='noreferrer'
+        >Give feedback</a>.
+      </p>
+      <p class='report-feedback-note'>(NOTE: These options require a GitHub account)</p>
+    </section>
+    {% endif %}
+    <footer class='footer'>
       <section>
-        <h3 class="footer-title">Ministries</h3>
-        <hr>
-        <div class="footer-links-list">
-          <a class="footer link" href="/ministries/central/">Central Ministry</a>
-          <a class="footer link" href="/ministries/food/">Ministry of Food</a>
-          <a class="footer link" href="/ministries/foreign-affairs/">Ministry of Foreign Affairs</a>
-          <a class="footer link" href="/ministries/health/">Ministry of Health</a>
-          <a class="footer link" href="/ministries/finance/">Ministry of Finance</a>
-          <a class="footer link" href="/ministries/immigration/">Ministry of Immigration</a>
-          <a class="footer link" href="/ministries/technology/">Ministry of Technology</a>
-          <a class="footer link" href="/ministries/defence/">Ministry of Defence</a>
+        <h3 class='footer-title'>Ministries</h3>
+        <hr />
+        <div class='footer-links-list'>
+          <a class='footer link' href='/ministries/central/'>Central Ministry</a>
+          <a class='footer link' href='/ministries/food/'>Ministry of Food</a>
+          <a class='footer link' href='/ministries/foreign-affairs/'>Ministry of Foreign Affairs</a>
+          <a class='footer link' href='/ministries/health/'>Ministry of Health</a>
+          <a class='footer link' href='/ministries/finance/'>Ministry of Finance</a>
+          <a class='footer link' href='/ministries/immigration/'>Ministry of Immigration</a>
+          <a class='footer link' href='/ministries/technology/'>Ministry of Technology</a>
+          <a class='footer link' href='/ministries/defence/'>Ministry of Defence</a>
         </div>
       </section>
       <section>
-        <h3 class="footer-title">Information</h3>
-        <hr>
-        <div class="footer-links-list">
-          <a class="footer link" href="/info/who-we-are/">Who we are</a>
-          <a class="footer link" href="/info/travelling-in-and-out/">Travelling in and out</a>
-          <a class="footer link" href="/news/">Government news</a>
-          <a class="footer link" href="/info/safety-and-residency/">Safety and Residency</a>
-          <a class="footer link" href="/info/food-health-and-wealth/">Food, Health and Wealth</a>
-          <a class="footer link" href="/info/business-and-commerce/">Business and Commerce</a>
+        <h3 class='footer-title'>Information</h3>
+        <hr />
+        <div class='footer-links-list'>
+          <a class='footer link' href='/info/who-we-are/'>Who we are</a>
+          <a class='footer link' href='/info/travelling-in-and-out/'>Travelling in and out</a>
+          <a class='footer link' href='/news/'>Government news</a>
+          <a class='footer link' href='/info/safety-and-residency/'>Safety and Residency</a>
+          <a class='footer link' href='/info/food-health-and-wealth/'>Food, Health and Wealth</a>
+          <a class='footer link' href='/info/business-and-commerce/'>Business and Commerce</a>
         </div>
       </section>
       <section>
-        <h3 class="footer-title">Services</h3>
-        <hr>
-        <div class="footer-links-list">
-          <a class="footer link" href="/start/pibss/">PIBSS</a>
-          <a class="footer link" href="/start/weather/">Plushie Kingdom weather</a>
-          <a class="footer link" href="/start/timeline/">Timeline</a>
+        <h3 class='footer-title'>Services</h3>
+        <hr />
+        <div class='footer-links-list'>
+          <a class='footer link' href='/start/pibss/'>PIBSS</a>
+          <a class='footer link' href='/start/weather/'>Plushie Kingdom weather</a>
+          <a class='footer link' href='/start/timeline/'>Timeline</a>
         </div>
       </section>
       <section>
-        <h3 class="footer-title">About us</h3>
-        <hr>
-        <div class="footer-links-list">
-          <a class="footer link" href="/about/pk-gov/">About the pk-gov website</a>
-          <a class="footer link" href="/info/who-we-are/#history-of-the-plushie-kingdom"
-            >History of the Plushie Kingdom</a
-          >
-          <a class="footer link" href="/about/gov-identity/">Government identity guidelines</a>
+        <h3 class='footer-title'>About us</h3>
+        <hr />
+        <div class='footer-links-list'>
+          <a class='footer link' href='/about/'>About the pk-gov website</a>
+          <a class='footer link' href='/info/who-we-are/#history-of-the-plushie-kingdom'>
+            History of the Plushie Kingdom
+          </a>
+          <a class='footer link' href='/dev/'>pk-dev</a>
         </div>
       </section>
     </footer>
@@ -94,7 +165,7 @@
     {# Dynamic JS processing #}
     {% set allScripts = layoutJs | combineAssets(jsPath) %}
     {% for file in allScripts %}
-      <script type="module" src="{{ file | url }}" defer></script>
+      <script type='module' src='{{ file | url }}' defer></script>
     {% endfor %}
   </body>
 </html>
