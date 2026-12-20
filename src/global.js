@@ -137,8 +137,10 @@ function closeNotificationsModal() {
 const rssButton = document.querySelector('.button.rss')
 if (rssButton !== null) {
   rssButton.addEventListener('click', getRSS)
+  console.log('rss ready')
 }
 function getRSS() {
+  console.log('rss pressed')
   const feedURL = window.location.origin + '/feed.xml'
   const rssButton = document.querySelector('.button.rss')
   navigator.clipboard.writeText(feedURL).then(() => {

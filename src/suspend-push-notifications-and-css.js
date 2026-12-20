@@ -1,10 +1,16 @@
 const noticeText = document.querySelector('.notifications-title')
-noticeText.textContent = "Push notifications and RSS feeds are temporarily suspended. Please view 'Temporary suspension of push notifications and RSS feed' for more details."
-console.log('hi')
+if (noticeText !== null) {
+  noticeText.textContent = "Push notifications and RSS feeds are temporarily suspended. Please view 'Temporary suspension of push notifications and RSS feed' for more details."
+}
 const modal = document.querySelector('.notifications-modal')
-modal.remove()
+if (modal !== null) {
+  modal.remove()
+}
 const noticeButton = document.querySelector('.notifications-button')
-noticeButton.addEventListener('click', () => {
-  console.log('hey ho')
-  alert("Push notifications and RSS feeds are temporarily suspended. Please view 'Temporary suspension of push notifications and RSS feed' for more details.")
-})
+if (noticeButton !== null) {
+  noticeButton.remove()
+}
+const rssButton = document.querySelector('.button.rss')
+if (rssButton !== null) {
+  rssButton.remove()
+}
