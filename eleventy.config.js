@@ -21,14 +21,13 @@ export default async function (eleventyConfig) {
 
     viteOptions: {
       clearScreen: false,
-      assetsInclude: ['**/*.xml'], // Tell Vite to include XML files in the dist build
       resolve: {
         alias: {
           // Allow references to `node_modules` folder directly
           '/node_modules': path.resolve('.', 'node_modules')
         }
       },
-      publicDir: 'src/assets', // Adjust to your actual source assets folder
+      publicDir: 'public',
       server: {
         fs: {
           allow: ['.']
@@ -36,6 +35,7 @@ export default async function (eleventyConfig) {
       },
       build: {
         mode: 'production',
+        emptyOutDir: false,
         rollupOptions: {
           // Explicitly tells Vite's bundler that the pagefind assets are external
           // and should be left alone
