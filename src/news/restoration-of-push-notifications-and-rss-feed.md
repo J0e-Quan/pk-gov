@@ -8,7 +8,7 @@ excerpt: The push notifications and RSS feed for Government news are now functio
 thumbnail: /assets/news-media/restoration-of-push-notifications-and-rss-feed/thumbnail.webp
 ---
 
-After the discovery that push notifications and the RSS feed for Government news had been failing silently for nearly 4 months, the Ministry of Technology started to work on a fix. Today, we're happy to announce that these issues have been resolved, and the usual push notifications and RSS feed functionality have been restored. 
+After the discovery that push notifications and the RSS feed for Government news had been failing silently for nearly 4 months on 19 December 2026, the Ministry of Technology started to work on a fix. Today, we're happy to announce that these issues have been resolved, and the usual push notifications and RSS feed functionality have been restored. 
 
 ## What's changed
 
@@ -16,9 +16,9 @@ After the discovery that push notifications and the RSS feed for Government news
 
 The previous notice informing users of the suspension has been removed, and the usual user interface has returned. 
 
-However, push notifications will remain unusable on pk-gov-beta, as OneSignal relies on "linking" to a specific domain for sending push notifications. As a result, there will be a similar notice in pk-gov-beta informing users that only the RSS feed is accessible through pk-gov-beta, as shown below:
+However, push notifications will remain unusable on pk-gov-beta, as OneSignal relies on "linking" to a specific domain for sending push notifications, meaning it cannot work on both pk-gov and pk-gov-beta at the same time. As a result, there will be a notice in pk-gov-beta informing users that only the RSS feed is accessible, as shown below:
 
-![Notice shown on pk-gov-beta]()
+![Notice shown on pk-gov-beta](/assets/news-media/restoration-of-push-notifications-and-rss-feed/beta-notice.webp)
 
 ## Moving forward
 
