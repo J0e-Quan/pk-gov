@@ -25,29 +25,29 @@ layoutCss:
     })
   </script>
 {% endblock %}
-{# MODAL FOR MANAGING NOTIFICATION PREFERENCES #}
-<dialog class='notifications-modal'>
-  <h2 class='notifications-modal-title'>How would you like to stay informed?</h2>
-  <div class='notification-modal-buttons'>
-    <div class='notification-modal-option'>
-      <h3 class='notification-modal-option-title'>Push Notifications</h3>
-      <p class='notification-modal-option-text'>
-        Get notifications on your device whenever a new article is published. (Ensure notifications
-        are enabled in your browser)
-      </p>
-      <button class='button push' type='button'>Enable notifications</button>
+{% if not isBeta %}
+  <dialog class='notifications-modal'>
+    <h2 class='notifications-modal-title'>How would you like to stay informed?</h2>
+    <div class='notification-modal-buttons'>
+      <div class='notification-modal-option'>
+        <h3 class='notification-modal-option-title'>Push Notifications</h3>
+        <p class='notification-modal-option-text'>
+          Get notifications on your device whenever a new article is published. (Ensure notifications
+          are enabled in your browser)
+        </p>
+        <button class='button push' type='button'>Enable notifications</button>
+      </div>
+      <div class='notification-modal-option'>
+        <h3 class='notification-modal-option-title'>RSS Feed (Advanced)</h3>
+        <p class='notification-modal-option-text'>
+          Use our RSS feed to read Government news articles with your favourite reader app.
+        </p>
+        <button class='button rss' type='button'>Copy RSS Feed URL</button>
+      </div>
     </div>
-    <div class='notification-modal-option'>
-      <h3 class='notification-modal-option-title'>RSS Feed (Advanced)</h3>
-      <p class='notification-modal-option-text'>
-        Use our RSS feed to read Government news articles with your favourite reader app.
-      </p>
-      <button class='button rss' type='button'>Copy RSS Feed URL</button>
-    </div>
-  </div>
-  <button class='button close' type='button'>Close menu</button>
-</dialog>
-{# END MODAL #}
+    <button class='button close' type='button'>Close menu</button>
+  </dialog>
+{% endif %}
 <main data-pagefind-body>
   <section class='hero'>
     <h1 class='hero-title'>Government news</h1>
@@ -62,13 +62,20 @@ layoutCss:
       >YouTube channel</a>.
     </p>
   </section>
-  <section class='notifications'>
-    <h2 class='notifications-title'>
-      Get notified whenever a new article is posted here. Click the 'Manage preferences' button to
-      enable push notifications.
-    </h2>
-    <button class='notifications-button button' type='button'>Manage preferences</button>
-  </section>
+  {% if isBeta %}
+    <section class='notifications'>
+      <h2 class='notifications-title'>Push notifications are disabled for pk-gov-beta, though the RSS feed is still functional.</h2>
+      <button class='button rss' type='button'>Copy RSS Feed URL</button>
+    </section>
+  {% else %}
+    <section class='notifications'>
+      <h2 class='notifications-title'>
+        Get notified whenever a new article is posted here. Click the 'Manage preferences' button to
+        enable push notifications.
+      </h2>
+      <button class='notifications-button button' type='button'>Manage preferences</button>
+    </section>
+  {% endif %}
   <section class='articles'>
     {% for post in collections.news | reverse %}
       <a class='article' href='{{ post.url }}'>
