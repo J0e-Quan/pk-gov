@@ -23,28 +23,56 @@ h2.title::before {
   box-shadow: inset 0 0 0 16px var(--central-ministry-colour);
 }
 
+.ministry.food.card {
+  box-shadow: inset 0 0 0 0 var(--ministry-of-food-colour);
+}
+
 .ministry.food.card:hover {
   box-shadow: inset 0 0 0 16px var(--ministry-of-food-colour);
+}
+
+.ministry.foreign-affairs.card {
+  box-shadow: inset 0 0 0 0 var(--ministry-of-foreign-affairs-colour);
 }
 
 .ministry.foreign-affairs.card:hover {
   box-shadow: inset 0 0 0 16px var(--ministry-of-foreign-affairs-colour);
 }
 
+.ministry.health.card {
+  box-shadow: inset 0 0 0 0 var(--ministry-of-health-colour);
+}
+
 .ministry.health.card:hover {
   box-shadow: inset 0 0 0 16px var(--ministry-of-health-colour);
+}
+
+.ministry.finance.card {
+  box-shadow: inset 0 0 0 0 var(--ministry-of-finance-colour);
 }
 
 .ministry.finance.card:hover {
   box-shadow: inset 0 0 0 16px var(--ministry-of-finance-colour);
 }
 
+.ministry.immigration.card {
+  box-shadow: inset 0 0 0 0 var(--ministry-of-immigration-colour);
+}
+
 .ministry.immigration.card:hover {
   box-shadow: inset 0 0 0 16px var(--ministry-of-immigration-colour);
 }
 
+.ministry.technology.card {
+  box-shadow: inset 0 0 0 0 var(--ministry-of-technology-colour);
+}
+
 .ministry.technology.card:hover {
   box-shadow: inset 0 0 0 16px var(--ministry-of-technology-colour);
+}
+
+.ministry.defence.card {
+  box-shadow: inset 0 0 0 0 var(--ministry-of-defence-colour);
 }
 
 .ministry.defence.card:hover {
