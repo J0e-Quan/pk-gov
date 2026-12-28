@@ -2,7 +2,7 @@
 tags: info
 layout: content-page.njk
 title: Batu Kawan Expedition (BKE)
-excerpt: Access the latest information about the BKE, including it's effects to the Plushie Kingdom and pk-gov, as well as how to get involved.
+excerpt: Access the latest information about the Batu Kawan Expedition (BKE).
 thumbnail:
 ---
 
