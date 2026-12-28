@@ -26,7 +26,11 @@ As the name suggests, the BKE will be conducted in the general area of Batu Kawa
 
 ### Safety and residency in the BKE
 
-As the BKE is geographically isolated from the Plushie Kingdom, the Ministry of Defence has partnered with 
+As the BKE is geographically isolated from the Plushie Kingdom, the Ministry of Defence has partnered with external defence contractors to supply a squad of Gunpla units to the BKE. 
+
+<!-- IMAGE OF GUNPLA AT BKE HERE -->
+
+They may appear small and cute, but are competent and versatile, ensuring that the BKE remains a safe place for plushies to live. This also ensures the Plushie Kingdom does not become short on Ministry of Defence staff, keeping the Plushie Kingdom safe from the Bad Guy.
 
 ## Joining and leaving the BKE
 
