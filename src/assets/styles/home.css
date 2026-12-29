@@ -84,7 +84,7 @@ section:not(footer section) {
 }
 
 .beta-faq {
-  background-color: orange;
+  background-color: var(--warning-colour);
   padding: var(--spacing-section-normal);
   font-size: var(--font-size-xl);
   grid-column: 1 / -1;

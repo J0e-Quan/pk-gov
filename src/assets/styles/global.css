@@ -370,7 +370,7 @@ select {
 }
 
 .report-feedback {
-  background-color: orange;
+  background-color: var(--warning-colour);
   padding: var(--spacing-section-normal);
   display: flex;
   flex-direction: column;
