@@ -14,7 +14,7 @@ We are currently aware of an issue where the push notifications and RSS feed for
 
 ---
 
-To prevent further confusion, we have decided to temporarily suspend these features in pk-gov. There will now be a notice displayed when clicking the 'Manage preferences' button to inform users of the suspension. 
+To prevent further confusion, we have decided to temporarily suspend these features in pk-gov. There will now be a notice displayed when clicking the 'Manage preferences' button to inform users of the suspension.
 
 ![notice displayed to inform users of the suspension](/assets/news-media/temporary-suspension-of-push-notifications-and-rss-feed/notice-example.webp)
 
@@ -22,4 +22,4 @@ To prevent further confusion, we have decided to temporarily suspend these featu
 
 ---
 
-We apologise for any inconvenience and confusion caused by this issue. The Ministry of Technology is currently working to resolve this issue, and we hope to provide more updates on the situation soon. 
+We apologise for any inconvenience and confusion caused by this issue. The Ministry of Technology is currently working to resolve this issue, and we hope to provide more updates on the situation soon.

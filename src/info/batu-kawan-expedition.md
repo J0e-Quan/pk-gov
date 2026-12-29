@@ -5,6 +5,7 @@ title: Batu Kawan Expedition (BKE)
 excerpt: Access the latest information about the Batu Kawan Expedition (BKE).
 thumbnail:
 ---
+
 <style>
   html {
     --theme: var(--bke-colour);
@@ -33,7 +34,7 @@ As the name suggests, the BKE will be conducted in the general area of Batu Kawa
 
 ### Safety and residency in the BKE
 
-As the BKE is geographically isolated from the Plushie Kingdom, the Ministry of Defence has partnered with external defence contractors to supply a squad of Gunpla units to the BKE. 
+As the BKE is geographically isolated from the Plushie Kingdom, the Ministry of Defence has partnered with external defence contractors to supply a squad of Gunpla units to the BKE.
 
 <!-- IMAGE OF GUNPLA AT BKE HERE -->
 
@@ -45,7 +46,7 @@ They may appear small and cute, but are competent and versatile, ensuring that t
 
 All Plushie Kingdom citizens are eligible to join the BKE. Plushies who wish to join can contact a staff member from the Ministry of Immigration for more details, including updating their information in PIBSS and arranging transportation. However, the Government aims to keep the number of plushies involved with the BKE at a minimum during the BKE's early stages, ensuring that operations can be conducted smoothly and efficiently.
 
-Plushies who wish to leave the BKE and return to the existing Plushie Kingdom should also contact a staff member from the Ministry of Immigration to go through the necessary processes. 
+Plushies who wish to leave the BKE and return to the existing Plushie Kingdom should also contact a staff member from the Ministry of Immigration to go through the necessary processes.
 
 ## Travelling to and from the BKE
 
@@ -64,7 +65,7 @@ Some Government staff is included in the initial batch of Plushie Kingdom citize
 - Prime Minister Pink Bear Bear
 - Deputy Prime Minister Another Pink Bear
 
-Besides this, the Studio and all its residents will also be relocated to the BKE. 
+Besides this, the Studio and all its residents will also be relocated to the BKE.
 <!-- EXTEND THIS IF NON-STUDIO RESIDENTS ARE ALSO GOING -->
 
 ### Changes to pk-gov and PIBSS

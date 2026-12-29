@@ -22,7 +22,7 @@ The complexity of a project's codebase can make a large difference in the speed 
 
 ### Standardised design
 
-Since its launch, pk-gov has been the home of our bold and modern, yet warm and welcoming Government identity. However, design elements used in pk-gov such as spacing, font sizes and more had little to no consistency, relying on "eyeballing" values rather than detailed specifications. 
+Since its launch, pk-gov has been the home of our bold and modern, yet warm and welcoming Government identity. However, design elements used in pk-gov such as spacing, font sizes and more had little to no consistency, relying on "eyeballing" values rather than detailed specifications.
 
 To make the design of pk-gov truly consistent, we have introduced new design tokens to the website. These are preset values for various design elements, removing the guesswork needed when designing new pages. Now, developers can simply choose from the design tokens available to style a page that always looks and feels like it belongs on pk-gov.
 
@@ -65,7 +65,6 @@ One key aspect of website accessibility is being able to navigate a website with
 ---
 
 ![design of the pk-gov-beta homepage](/assets/news-media/ending-2026-on-a-high-note-with-new-features-for-pk-gov/beta.webp)
-
 
 One of our main priorities with pk-gov is to make it a reliable resource for accessing Government information and services. As a result, we only announce and release updates when they are 100% completed. However, curious users who want to try out new changes to pk-gov before they are released can now do so by visiting [pk-gov-beta](https://pk-gov-beta.onrender.com/), the new 'beta' version of our website! As pk-gov-beta is always under development, it can be less stable than the existing pk-gov, so there are several visual cues indicating to users that they are on a different version of pk-gov:
 

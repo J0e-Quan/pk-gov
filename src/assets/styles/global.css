@@ -708,7 +708,7 @@ pagefind-searchbox::part(input) {
   }
   input {
     padding: var(--spacing-input-compact);
-    font-size: var(--font-size-s); 
+    font-size: var(--font-size-s);
   }
   .select {
     font-size: var(--font-size-xs);

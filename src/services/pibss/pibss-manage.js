@@ -586,7 +586,14 @@ function renderLocationForm() {
   locationWrapper.classList.add('form-input-wrapper')
   const locationSelect = document.createElement('select')
   locationSelect.classList.add('register-location-select')
-  const locations = ['Big Tent Plains', 'Big Tent Stacks', 'The BKE', 'The Studio (BKE)', 'The Bedroom', 'The Sofa']
+  const locations = [
+    'Big Tent Plains',
+    'Big Tent Stacks',
+    'The BKE',
+    'The Studio (BKE)',
+    'The Bedroom',
+    'The Sofa'
+  ]
   for (const location of locations) {
     const locationOption = document.createElement('option')
     locationOption.classList.add('register-type-option')
@@ -1162,7 +1169,14 @@ function renderUpdateLocationPage() {
   const newLocationSelect = document.createElement('select')
   newLocationSelect.classList.add('update-location-new-location-select')
   newLocationSelect.id = 'new-location-select'
-  const locations = ['Big Tent Plains', 'Big Tent Stacks', 'The BKE', 'The Studio (BKE)', 'The Bedroom', 'The Sofa']
+  const locations = [
+    'Big Tent Plains',
+    'Big Tent Stacks',
+    'The BKE',
+    'The Studio (BKE)',
+    'The Bedroom',
+    'The Sofa'
+  ]
   for (let i = 0; i < locations.length; i++) {
     if (locations[i] === formData.selectedPlushie.currentLocation) {
       continue
