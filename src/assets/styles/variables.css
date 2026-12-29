@@ -81,5 +81,6 @@
   --ministry-of-technology-colour: rgb(74, 255, 209);
   --ministry-of-defence-colour: rgb(165, 165, 165);
   /* OTHER COLOURS */
+  --warning-colour: rgb(255, 165, 0);
   --bke-colour: rgb(119, 25, 239);
 }
