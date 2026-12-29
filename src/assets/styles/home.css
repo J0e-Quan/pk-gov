@@ -13,6 +13,14 @@ h2.title::before {
   display: none;
 }
 
+.bke.card {
+  box-shadow: inset 0 0 0 0 var(--bke-colour);
+}
+
+.bke.card:hover {
+  box-shadow: inset 0 0 0 16px var(--bke-colour);
+}
+
 .ministry-icon {
   flex-shrink: 1;
   min-width: 0;
