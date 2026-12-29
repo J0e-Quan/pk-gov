@@ -5,6 +5,13 @@ title: Batu Kawan Expedition (BKE)
 excerpt: Access the latest information about the Batu Kawan Expedition (BKE).
 thumbnail:
 ---
+<style>
+  html {
+    --theme: var(--bke-colour);
+    --theme-accent: rgb(255, 255, 255);
+    --theme-accent-alt: rgb(0, 0, 0);
+  }
+</style>
 
 ## What is the BKE?
 

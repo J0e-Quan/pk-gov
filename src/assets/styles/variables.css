@@ -71,7 +71,7 @@
   --spacing-card-compact: var(--spacing-xs) var(--spacing-s);
   --spacing-footer-normal: var(--spacing-m) var(--spacing-xxxl) var(--spacing-xl);
   --spacing-footer-compact: var(--spacing-m) var(--spacing-xl) var(--spacing-xl);
-  /* COLOURS */
+  /* MINISTRY COLOURS */
   --central-ministry-colour: rgb(104, 160, 255);
   --ministry-of-food-colour: rgb(255, 220, 0);
   --ministry-of-foreign-affairs-colour: rgb(54, 83, 255);
@@ -80,4 +80,6 @@
   --ministry-of-immigration-colour: rgb(195, 140, 0);
   --ministry-of-technology-colour: rgb(74, 255, 209);
   --ministry-of-defence-colour: rgb(165, 165, 165);
+  /* OTHER COLOURS */
+  --bke-colour: rgb(119, 25, 239);
 }
