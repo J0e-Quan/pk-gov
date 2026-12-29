@@ -123,7 +123,7 @@ function sortLocation() {
   const locations = [
     { name: 'Big Tent Plains', population: undefined },
     { name: 'Big Tent Stacks', population: undefined },
-    { name: 'The Studio', population: undefined },
+    { name: 'The Studio (BKE)', population: undefined },
     { name: 'The Bedroom', population: undefined },
     { name: 'The Sofa', population: undefined }
   ]
