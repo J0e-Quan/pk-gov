@@ -23,6 +23,8 @@ jobs:
         run: npm ci
 
       - name: Build static site
+        env:
+          SITE_ENV: ${{ github.ref_name == 'beta' && 'beta' || 'production' }}
         run: npm run build
 
       - name: Wait for Render deploy to finish
@@ -30,7 +32,8 @@ jobs:
 
       - name: Archive pages to Internet Archive
         env:
-          SITE_URL: 'https://pk-gov.onrender.com'
+          SITE_ENV: ${{ github.ref_name == 'beta' && 'beta' || 'production' }}
+          SITE_URL: ${{ github.ref_name == 'beta' && 'https://pk-gov-beta.onrender.com' || 'https://pk-gov.onrender.com' }}
           IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
           IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
           DIST_DIR: 'dist'
