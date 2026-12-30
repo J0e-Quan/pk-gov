@@ -84,6 +84,11 @@ In 2026, Pink Bear Bear, who had played a major role in leading the Kingdom alon
 ![Picture of the Prime Minister unveiling PIBSS at a press release](/assets/info-media/who-we-are/pibss.webp)
 On 6 August 2026, the Government unveiled their largest project ever, a live database containing basic data about all Plushie Kingdom residents. This system ensured that no plushies were left out and enabled accurate recording of data such as date joined and type of each plushie. Besides viewing all data stored in the database, PIBSS also enabled the generation of detailed statistics about the Kingdom.
 
+### January 2027: Beginning of the Batu Kawan Expedition (BKE)
+
+<!-- picture? -->
+On (INSERT DATE HERE), the Government would launch an expedition to survey the area of Batu Kawan, a potential new location for the Plushie Kingdom. ? plushies formed the initial batch of explorers as they spearheaded the start of an exciting new period for the Kingdom!
+
 ### Present Day
 
 Today, the Plushie Kingdom has gone a long way from that house with the red walls and yellow windows in Bagan Serai. There's been relocations, a global pandemic and countless new plushies joining the Kingdom. But no matter what, all the Kingdom's plushies will never abandon, and will always strive to achieve that founding purpose that started it all: Enable all plushies to live life to the fullest.
