@@ -42,6 +42,10 @@ In case of a major disaster or required temporary migration, the Plushie Kingdom
 - The Bedroom
 - The Studio
 
+<div class='bke-notice in-page'>
+  <p class='bke-notice-text'>As the Studio has been relocated to the BKE, it is no longer serving as a temporary shelter.</p>
+</div>
+
 ## Places to stay
 
 ---
@@ -67,7 +71,11 @@ This is the luxurious residence of the Prime Minister and the King, after his 20
 ![Picture of the Sofa](/assets/info-media/safety-and-residency/the-sofa.webp)
 As the closest residential area to the Big Tent in the greater Plushie Kingdom region, the Sofa is capable of housing many plushies, and is used as the main temporary shelter if needed. As it is mostly uninhabited due to the lack of amenities, the Sofa can also be used as an event space! The Sofa is also used for Government-related media operations, such as taking staff photos and making video versions of major announcements.
 
-### The Studio
+<!-- ### The Studio
 
 ![Picture of the Studio](/assets/info-media/safety-and-residency/the-studio.webp)
-Located next to the Sofa, this is the newest residential area in the Kingdom! It's where the Foreign Minister resides to provide a convenient and safe location for diplomatic discussions in the greater Plushie Kingdom region. True to its name, the Studio has been the site of many music productions over the years, attracting even the Loch Ness Monster Nessie and her son! There's also a Health Officer stationed here, so that plushies don't have to travel to the Big Tent for simpler medical treatments. If the Sofa's capacity is not enough for temporary shelter purposes, the Studio can also be used as a temporary shelter.
+Located next to the Sofa, this is the newest residential area in the Kingdom! It's where the Foreign Minister resides to provide a convenient and safe location for diplomatic discussions in the greater Plushie Kingdom region. True to its name, the Studio has been the site of many music productions over the years, attracting even the Loch Ness Monster Nessie and her son! There's also a Health Officer stationed here, so that plushies don't have to travel to the Big Tent for simpler medical treatments. If the Sofa's capacity is not enough for temporary shelter purposes, the Studio can also be used as a temporary shelter. -->
+
+<div class='bke-notice in-page'>
+  <p class='bke-notice-text'>The Studio has been relocated to the BKE, and therefore is no longer considered a location in the greater Plushie Kingdom region.</p>
+</div>
