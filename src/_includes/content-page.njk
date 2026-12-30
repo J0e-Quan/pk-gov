@@ -26,7 +26,7 @@ layoutCss:
   {% if 'affected-by-bke' in tags %}
     <div class='bke-notice'>
       <h2 class='bke-notice-title'>The BKE affects information on this page.</h2>
-      <p class='bke-notice-text'>The Batu Kawan Expedition (BKE) introduces many changes to the Plushie Kingdom and pk-gov, causing existing information on this page to potentially be incorrect or incomplete. As a result, there will be notices placed near these pieces of information to make things clear. For more information, visit the <a href="/info/batu-kawan-expedition/" class='link'>BKE information page</a>.</p>
+      <p class='bke-notice-text'>The Batu Kawan Expedition (BKE) introduces many changes to the Plushie Kingdom and pk-gov, meaning information on this page may be unclear or incomplete. As a result, notices will be placed near these pieces of information to clear things up, identified by this purple border. For more information, visit the <a href="/info/batu-kawan-expedition/" class='link'>BKE information page</a>.</p>
     </div>
   {% endif %}
   <section class='table-of-contents-container' data-pagefind-ignore='all'>
@@ -41,7 +41,7 @@ layoutCss:
   <button class='print' type='button'>Print page</button>
   {% if tags == 'news' %}
     <a class='return' href='/news/'>Return to news list</a>
-  {% elif tags == 'info' or tags == 'about' %}
+  {% elif 'info' in tags or tags == 'about' %}
     <a class='return' href='/'>Return to homepage</a>
   {% elif tags == 'dev' %}
     <a class='return' href='/dev/'>Return to pk-dev</a>

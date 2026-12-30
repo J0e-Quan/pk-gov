@@ -1,5 +1,7 @@
 ---
-tags: info
+tags: 
+  - info
+  - affected-by-bke
 layout: content-page.njk
 title: Who we are
 excerpt: Learn about the Kingdom's storied history, current location and inhabitants.
@@ -14,6 +16,10 @@ thumbnail:
 
 The Plushie Kingdom is currently located within Penang, Malaysia. All plushies from the previous settlements now reside in this central location. The majority of plushies live under the Big Tent, but other inhabited areas also exist within the greater Plushie Kingdom region.
 
+<div class='bke-notice in-page'>
+  <p class='bke-notice-text'>Besides the Plushie Kingdom, the BKE is also an area populated by the Kingdom's plushies, which you can learn more about by visiting the <a href="/info/batu-kawan-expedition/" class='link'>BKE information page</a>.</p>
+</div>
+
 ### Who lives in the Plushie Kingdom?
 
 The Plushie Kingdom is home to plushies from various cultures and countries. We're proud to have a healthy global community of plushies, where everyone can live in harmony. Inclusivity is our top priority, so no matter where you're from, you're always welcome to the Kingdom.
@@ -21,6 +27,10 @@ The Plushie Kingdom is home to plushies from various cultures and countries. We'
 ### What is the greater Plushie Kingdom region?
 
 The greater Plushie Kingdom region is a large area composed of several locations which are inhabited by plushies, but are typically not considered to be in the main Plushie Kingdom area, being the Big Tent. However, the entire region is subjected to the same Government laws and policies. More information about each location can be found in the <a class='link' href="/info/safety-and-residency/">Safety and Residency</a> page.
+
+<div class='bke-notice in-page'>
+  <p class='bke-notice-text'>As the BKE is geographically isolated from the Plushie Kingdom, it is not included in the greater Plushie Kingdom region, but still remains under the Government's administration.</p>
+</div>
 
 ### What happened to the Plushie Village?
 
