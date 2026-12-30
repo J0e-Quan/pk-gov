@@ -70,7 +70,7 @@ Besides this, the Studio and all its residents will also be relocated to the BKE
 
 ### Changes to pk-gov and PIBSS
 
-To ensure plushies can stay up to date with the BKE, this information page will be updated regularly as more developments occur. Besides that, there will be notices shown on other pages which may contain information that is now contradictory or inaccurate as a result of the BKE.
+To ensure plushies can stay up to date with the BKE, this information page will be updated regularly as more developments occur. Besides that, there will be notices shown on other pages which may contain information that is now contradictory or inaccurate as a result of the BKE which help to correct or clarify on information regarding the BKE.
 
 <!-- EXAMPLE OF NOTICE HERE -->
 
