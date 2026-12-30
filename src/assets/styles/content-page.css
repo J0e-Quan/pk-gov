@@ -7,8 +7,20 @@ section:not(.hero, footer section, .report-feedback) {
   padding: var(--spacing-section-normal);
 }
 
-.bke-notice-text {
+.bke-notice.in-page {
+  margin-bottom: var(--spacing-s);
+  padding: var(--spacing-section-compact);
+}
+
+.page p.bke-notice-text {
+  font-size: var(--font-size-s);
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.bke-notice-title + .bke-notice-text {
   margin-top: var(--spacing-xxs);
+  text-align: initial;
   font-size: var(--font-size-s);
 }
 

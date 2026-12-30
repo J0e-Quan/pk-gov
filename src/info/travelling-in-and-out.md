@@ -55,6 +55,10 @@ Existing citizens fufilling any of the following conditions are exempted from bi
 - You have gone through biosecurity measures at another location, and have not left the container you were stored in for the rest of the trip
 - You have only left the container in clean/safe conditions, and have not been in contact with any risk-bearing individuals, such as strangers or individuals who have not taken a bath
 
+<div class='bke-notice in-page'>
+  <p class='bke-notice-text'>As the BKE is geographically isolated from the greater Plushie Kingdom region, travelling between the Plushie Kingdom and BKE is considered as leaving the greater Plushie Kingdom region.</p>
+</div>
+
 ## Leaving the Plushie Kingdom
 
 ---
