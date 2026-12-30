@@ -23,6 +23,12 @@ layoutCss:
       <img class='hero-thumbnail' src='{{ thumbnail }}' alt='{{ thumbnail-alt }}' />
     {% endif %}
   </section>
+  {% if 'affected-by-bke' in tags %}
+    <div class='bke-notice'>
+      <h2 class='bke-notice-title'>The BKE affects information on this page.</h2>
+      <p class='bke-notice-text'>The Batu Kawan Expedition (BKE) introduces many changes to the Plushie Kingdom and pk-gov, causing existing information on this page to potentially be incorrect or incomplete. As a result, there will be notices placed near these pieces of information to make things clear. For more information, visit the <a href="/info/batu-kawan-expedition/" class='link'>BKE information page</a>.</p>
+    </div>
+  {% endif %}
   <section class='table-of-contents-container' data-pagefind-ignore='all'>
     <h2 class='table-of-contents-title'>In this page:</h2>
     <hr />

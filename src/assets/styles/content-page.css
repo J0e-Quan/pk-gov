@@ -2,6 +2,16 @@ section:not(.hero, footer section, .report-feedback) {
   padding: var(--spacing-section-normal);
 }
 
+.bke-notice {
+  border: 16px solid var(--bke-colour);
+  padding: var(--spacing-section-normal);
+}
+
+.bke-notice-text {
+  margin-top: var(--spacing-xxs);
+  font-size: var(--font-size-s);
+}
+
 .page p,
 .page pre {
   font-size: var(--font-size-s);
@@ -275,6 +285,13 @@ p.pibss-location {
   .header,
   main section:not(footer section) {
     padding: var(--spacing-section-compact);
+  }
+  .bke-notice {
+    padding: var(--spacing-section-compact);
+  }
+  .bke-notice-text {
+    line-height: var(--line-height-relaxed);
+    font-size: var(--font-size-xs);
   }
   .hero-date {
     font-size: var(--font-size-xs);
