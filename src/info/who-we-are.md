@@ -96,7 +96,7 @@ On 6 August 2026, the Government unveiled their largest project ever, a live dat
 
 ### January 2027: Beginning of the Batu Kawan Expedition (BKE)
 
-<!-- picture? -->
+<!-- PICTURE HERE -->
 On (INSERT DATE HERE), the Government would launch an expedition to survey the area of Batu Kawan, a potential new location for the Plushie Kingdom. ? plushies formed the initial batch of explorers as they spearheaded the start of an exciting new period for the Kingdom!
 
 ### Present Day

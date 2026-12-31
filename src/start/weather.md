@@ -1,5 +1,7 @@
 ---
-tags: info
+tags: 
+  - info
+  - affected-by-bke
 layout: content-page.njk
 title: Plushie Kingdom weather
 excerpt: Get the latest updates on weather information in the Kingdom and the surrounding George Town area here. Powered by <a class="link" href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a>.
@@ -15,6 +17,10 @@ thumbnail:
 ---
 
 The Plushie Kingdom weather service provides up-to-date information on the latest weather conditions in the greater Plushie Kingdom region and the surrounding George Town area. Severe weather alerts are NOT delivered here, those will be posted in the <a class="link" href="/news/">Government news</a> page.
+
+<div class='bke-notice in-page'>
+  <p class='bke-notice-text'>The weather service does NOT provide weather information for the BKE. Plushies can use the alternative sources listed below and search for 'Batu Kawan' to get weather information for the BKE. </p>
+</div>
 
 ## Alternative sources of weather information
 
