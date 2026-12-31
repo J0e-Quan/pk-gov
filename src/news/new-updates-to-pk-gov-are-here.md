@@ -1,5 +1,7 @@
 ---
-tags: news
+tags: 
+  - news
+  - affected-by-bke
 layout: content-page.njk
 date: 2026-06-02
 author: Technology Minister Android
@@ -19,6 +21,10 @@ Today, we're introducing two new features to pk-gov that make it an even better 
 ![Picture showing weather page](/assets/news-media/new-updates-to-pk-gov-are-here/weather.webp)
 
 Powered by <a class='link' href='https://open-meteo.com/' target='_blank' rel='noreferrer'>Open-Meteo</a>, our new weather page lets you stay one step ahead of Mother Nature by providing weather updates for the Kingdom and the surrounding George Town area. We provide hourly forecasts for 24 hours, and daily forecasts for 7 days. The weather page can be accessed from the homepage and footer. Any weather alerts will be posted on our <a class="link" href="/news/">Government news</a> page.
+
+<div class='bke-notice in-page'>
+  <p class='bke-notice-text'>The weather service does NOT provide weather information for the BKE. For more details, pleasee visit the weather service's <a href="/start/weather/" class='link'>Start Page</a>.</p>
+</div>
 
 ## Search for anything on pk-gov
 
