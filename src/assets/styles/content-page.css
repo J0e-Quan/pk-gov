@@ -7,6 +7,10 @@ section:not(.hero, footer section, .report-feedback) {
   padding: var(--spacing-section-normal);
 }
 
+.bke-notice-title::before {
+  display: none;
+}
+
 .bke-notice.in-page {
   margin-bottom: var(--spacing-s);
   padding: var(--spacing-section-compact);
