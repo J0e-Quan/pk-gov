@@ -1,4 +1,4 @@
-This contains information about the file structure of pk-gov. For information on how to contribute to pk-gov, refer to [CONTRIBUTING.md](CONTRIBUTING.md). For more detailed developer information, refer to [pk-dev](https://pk-gov.onrender.com/dev)
+This contains information about the file structure of pk-gov. For information on how to contribute to pk-gov, refer to [CONTRIBUTING.md](CONTRIBUTING.md). For more detailed developer information, refer to [pk-dev](https://pk-gov.onrender.com/dev).
 
 ## Structure of this website
 
