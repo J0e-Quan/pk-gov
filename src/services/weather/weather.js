@@ -1,12 +1,12 @@
 const weatherIcons = {
-  sunny: new URL('../../assets/weather-icons/sunny.svg', import.meta.url).href,
-  night: new URL('../../assets/weather-icons/night.svg', import.meta.url).href,
-  cloudy: new URL('../../assets/weather-icons/cloudy.svg', import.meta.url).href,
-  sunnyCloudy: new URL('../../assets/weather-icons/sunny-cloudy.svg', import.meta.url).href,
-  nightCloudy: new URL('../../assets/weather-icons/night-cloudy.svg', import.meta.url).href,
-  rain: new URL('../../assets/weather-icons/rain.svg', import.meta.url).href,
-  thunderstorm: new URL('../../assets/weather-icons/thunderstorm.svg', import.meta.url).href,
-  generic: new URL('../../assets/weather-icons/generic.svg', import.meta.url).href
+  sunny: new URL('../../assets/icons/weather/sunny.svg', import.meta.url).href,
+  night: new URL('../../assets/icons/weather/night.svg', import.meta.url).href,
+  cloudy: new URL('../../assets/icons/weather/cloudy.svg', import.meta.url).href,
+  sunnyCloudy: new URL('../../assets/icons/weather/sunny-cloudy.svg', import.meta.url).href,
+  nightCloudy: new URL('../../assets/icons/weather/night-cloudy.svg', import.meta.url).href,
+  rain: new URL('../../assets/icons/weather/rain.svg', import.meta.url).href,
+  thunderstorm: new URL('../../assets/icons/weather/thunderstorm.svg', import.meta.url).href,
+  generic: new URL('../../assets/icons/weather/generic.svg', import.meta.url).href
 }
 
 async function getData() {

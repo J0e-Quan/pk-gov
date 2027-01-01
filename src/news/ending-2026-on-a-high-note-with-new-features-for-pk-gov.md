@@ -73,7 +73,7 @@ One of our main priorities with pk-gov is to make it a reliable resource for acc
 - The FAQ section in the homepage
 - A section above the footer where users can report a bug or give feedback
 
-This will enable us to announce upcoming features for pk-gov at an earlier date, as well as allowing users to try them out early. Our current process of preserving pk-gov in the Internet Archive will also cover pk-gov-beta starting today, ensuring that more of our digital history remains accessible in the future.
+This will enable us to announce upcoming features for pk-gov at an earlier date, as well as allowing users to try them out early. However, our current process of preserving pk-gov in the Internet Archive will will not apply to pk-gov-beta, to prevent excessive use of the Internet Archive which may be flagged as attempting to abuse the service.
 
 ## See you next year!
 

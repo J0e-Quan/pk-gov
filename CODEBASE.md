@@ -1,4 +1,4 @@
-This contains information about the file structure of pk-gov. For information on how to contribute to pk-gov, refer to [CONTRIBUTING.md](CONTRIBUTING.md). For more detailed developer information, refer to [pk-dev](https://pk-gov.onrender.com/dev)
+This contains information about the file structure of pk-gov. For information on how to contribute to pk-gov, refer to [CONTRIBUTING.md](CONTRIBUTING.md). For more detailed developer information, refer to [pk-dev](https://pk-gov.onrender.com/dev).
 
 ## Structure of this website
 
@@ -22,14 +22,12 @@ This is where assets like fonts, pictures and CSS files are located.
 - `downloadable/` is where the downloadable gov assets are located (they are stored as .zip files)
 - `favicons/` is where all favicons are located, pages without their own favicon use `generic.svg`
 - `fonts/` is where the font files are stored
-- `icons` contains several generic icons used throughout pk-gov, such as the loading animation used by the weather page
+- `icons` all icons used in pk-gov, within it are some generic icons used throughout the website like the loading icon used by the weather page, as well as subfolders `ministry/` for SVGs of the ministry icons and `weather/` for icons used by the weather service 
 - `info-media` is where all media such as images used by 'info pages' are stored. They are grouped into folders which have the same name as the page that uses them
 - `lottie/` is where the lottie animations used by the ministry pages are stored
-- `ministry-icons/` is where SVGs of the ministry icons are located
 - `news-media/` is where all media such as images used by news articles are stored. They are grouped into folders which have the same name as the page that uses them
 - `pictures/` is where all pictures used by other pages are stored. Currently, only minister pictures are here, but they are kept in a `ministers/` folder in case other types of pictures are added in the future
 - `styles/` is where all .css files are stored, including `global.css`, which resets some default css styling and contains some styles commonly used throughout pk-gov, and `variables.css`, which loads fonts from `fonts/` and contains css custom properties/design tokens used in pk-gov
-- `weather-icons` is where all icons used by the weather service are located
 
 ### dev/
 
